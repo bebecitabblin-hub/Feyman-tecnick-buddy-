@@ -10,6 +10,7 @@
 ​Step 2 – Explain: Explain the concept in plain language without looking at your notes. Answer the agent's naive follow-up questions ("Why?", "What does that term mean?").
 
 ​Step 3 – Review Gaps: Check your Scorecard (10%–100%), enjoy the feedback meme, and review the specific chapters/slides flagged by the agent without receiving the direct answer. Re-explain the missing parts.
+
 ​Step 4 – Simplify: Provide a short everyday analogy and verify where the analogy holds or breaks down.
 
 ​3. Limitations
